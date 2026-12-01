@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // One complete recipe upgrading a single pack of instant noodles (992 chars, gate allows 1-1000).
-const RECIPE: string = "TOASTED-CRUMB HOT-SOUR BOWL - 1 pack instant noodles\nBroth: 500ml water, seasoning, 1 tbsp rice vinegar, 1 tsp tomato paste, 1/2 tsp each white pepper, sugar, 1 tsp soy, 1 tsp sesame oil. Protein+veg: 80g tofu, 80g mushrooms, 3g garlic, 40g spinach, 10g spring onion. Egg: 1 beaten. Toppings: 20g crumbs, 1 tsp chilli oil.\n1. Snap 20g off brick; crush in mug. Pot, medium, dry: toast 2 min. Half to bowl, half aside.\n2. Pot, high, 1 tsp oil: mushrooms + garlic 3 min, browned. Paste 30 sec, dark. 500ml water + tofu in, boil.\n3. Rest of brick in, medium-high, 2 min. Spinach, 20 sec.\n4. Low simmer: seasoning, vinegar, pepper, sugar, soy. Drizzle egg, stir one way, 20 sec = ribbons. Taste: sour, savoury.\n5. Pour over bowl crumbs; top: crumbs, spring onion, chilli oil.\nVariations: 1) 70g chicken for tofu. 2) 40g peas with spinach.\nTips: 1) Noodles 30 sec under packet time; ribbons finish springy, not soggy. 2) Top crumbs crunchy; bowl crumbs give body. 3) Vinegar late: bright, balanced.";
+const RECIPE: string = "CRUMB HOT-SOUR BOWL - 1 pack instant noodles\n500ml water, seasoning, 1 tbsp rice vinegar, 1 tsp tomato paste, 1/2 tsp each white pepper, sugar, 1 tsp soy, 5g butter, 1 tsp sesame oil, 80g tofu, 80g mushrooms, 5g garlic, 40g spinach, 10g spring onion, 1 egg beaten, 20g crumbs, 1 tsp chilli flakes.\n1. Snap 20g off, crush. Pot, medium, dry: toast 2 min, golden. Half in bowl, half aside.\n2. Same pot, high: butter, mushrooms 3 min, hard-browned. Garlic + paste 30 sec, dark. Vinegar splash. Water + tofu in, boil.\n3. Rest of brick in, medium-high, 90 sec. Lift noodles out; low simmer.\n4. Seasoning, vinegar, pepper, sugar, soy in. Drizzle egg, stir one way 20 sec = ribbons. Spinach 20 sec. Taste: sour, savoury.\n5. Noodles back 30 sec; pour over crumbs. Sesame oil, chilli flakes, spring onion over.\nVariations: 1) 70g chicken for tofu (boil 3 min). 2) 40g peas with spinach.\nTips: 1) Two-stage: springy, never soggy. 2) Bowl crumbs rich-soft; top crunchy. 3) Vinegar late: bright, balanced.";
 
 // Bounty gate: entry must be 1-1000 characters of UTF-8 text, not only white space.
 const MIN_CHARS = 1;
@@ -15,7 +15,7 @@ function validateEntry(text: string): void {
     throw new Error("entry must not be empty");
   }
   if (text.length < MIN_CHARS || text.length > MAX_CHARS) {
-    throw new Error(`entry must be ${MIN_CHARS}-${MAX_CHARS} characters, got ${text.length}`);
+    throw new Error("entry length out of gate: " + text.length);
   }
 }
 
