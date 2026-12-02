@@ -1,18 +1,20 @@
-# One Pack, One Seriously Upgraded Bowl
+# One Pack, Two Textures
 
 [![Make.fun bounty](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
 [![Make.fun leaderboard](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/emasinves0-commits/one-pack-upgraded-bowl/rank.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
 [![Make.fun reward](https://make.fun/badge/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4/emasinves0-commits/one-pack-upgraded-bowl/reward.svg)](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4)
 
-One complete recipe upgrading a single pack of instant noodles — an entry for the [One Pack, One Seriously Upgraded Bowl bounty](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4) on make.fun.
+An entry for the [One Pack, One Seriously Upgraded Bowl bounty](https://make.fun/bounty/u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4) on make.fun: a single pack of instant noodles rebuilt into a hot-sour bowl with a crisped crumb topping.
 
-## The recipe
+## The idea
 
-A hot-sour bowl built on one pack used two ways: 20 g snapped off the brick, crushed and dry-toasted into crumbs — half softened under the broth for body, half kept crunchy on top, so the noodles taste more of themselves. The broth layers browned mushrooms and garlic, tomato paste fried dark, rice vinegar added late with a pinch of sugar, white-pepper heat plus chilli oil, sesame richness, and egg ribbons stirred one way at a low simmer. Every amount is exact, every step carries a time and a heat level, and the two variations and three tips keep the bowl rich, balanced and springy rather than soggy.
+Most upgrades throw extra ingredients at the pack and call it done. This one splits the brick itself into two roles. Twenty grams get snapped off, crushed, and dry-toasted until golden: half sinks into the bowl where the broth softens it into body, half stays dry and lands on top for crunch. The rest of the noodles cook in two short stages so they stay springy instead of going slack in the soup.
 
-## How it runs
+The broth leans on hard-browned mushrooms, tomato paste fried until dark, and rice vinegar stirred in late so the sourness stays bright against the butter and sesame. Egg ribbons, spinach, chilli flakes, and spring onion finish it. Every quantity is weighed, every step carries a heat level and a time, and the whole text fits the bounty's 1000-character gate at 992 characters.
 
-`main.ts` (Node 22) validates the recipe against the 1–1000 character gate and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt` — 992 characters. The recipe text itself lives in `recipe.txt`.
+## Running it
+
+`main.ts` (Node 22) checks the recipe against the 1–1000 character limit and writes it to `$MAKEFUN_OUTPUT_DIR/entry.txt`. The plain recipe text also sits in `recipe.txt`.
 
 ## License
 
